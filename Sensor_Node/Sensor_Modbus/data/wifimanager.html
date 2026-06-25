@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sensor Node Config</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center; background-color: #eef2f7; padding: 20px; }
+        .card { background: white; padding: 25px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); max-width: 400px; margin: auto; }
+        h2 { color: #034078; margin-bottom: 20px; border-bottom: 2px solid #034078; padding-bottom: 10px; }
+        h3 { color: #555; text-align: left; font-size: 16px; margin-top: 20px; background: #f0f0f0; padding: 5px; }
+        label { display: block; text-align: left; font-size: 13px; color: #666; margin-bottom: 5px; font-weight: bold; }
+        input { width: 100%; padding: 10px; margin-bottom: 12px; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; font-size: 14px; }
+        input[type=submit] { background-color: #27ae60; color: white; border: none; cursor: pointer; transition: 0.3s; font-weight: bold; font-size: 16px; margin-top: 10px; }
+        input[type=submit]:hover { background-color: #219150; }
+        .grid { display: flex; gap: 10px; }
+        .grid div { flex: 1; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Node Configuration</h2>
+        <form action="/" method="POST">
+            <h3>1. Mesh Settings</h3>
+            <label>Node Name</label>
+            <input type="text" name="m_name" placeholder="เช่น Room-A1" required>
+            <label>Mesh Prefix (SSID)</label>
+            <input type="text" name="m_prefix" required>
+            <label>Mesh Password</label>
+            <input type="password" name="m_pass" required>
+            <label>Mesh Port</label>
+            <input type="number" name="m_port" value="5555">
+
+            <h3>2. Modbus Settings</h3>
+            <div class="grid">
+                <div>
+                    <label>Slave ID</label>
+                    <input type="number" name="mb_id" value="1">
+                </div>
+                <div>
+                    <label>Start Addr</label>
+                    <input type="number" name="mb_addr" value="0">
+                </div>
+            </div>
+            <div class="grid">
+                <div>
+                    <label>RX Pin</label>
+                    <input type="number" name="mb_rx" value="16">
+                </div>
+                <div>
+                    <label>TX Pin</label>
+                    <input type="number" name="mb_tx" value="17">
+                </div>
+            </div>
+            
+            <input type="submit" value="Save Config & Restart">
+        </form>
+    </div>
+</body>
+</html>

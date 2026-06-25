@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gateway Config</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="topnav">
+        <h1>Gateway Configuration</h1>
+    </div>
+    <div class="content">
+        <div class="card">
+            <form action="/save" method="POST">
+                <h2>WiFi & MQTT Settings</h2>
+                <input type="text" name="q_ssid" placeholder="WiFi SSID" required>
+                <input type="password" name="q_pass" placeholder="WiFi Password">
+                <input type="text" name="mqtt_server" placeholder="MQTT Broker (broker.emqx.io)">
+                <input type="text" name="mqtt_user" placeholder="MQTT User">
+                <input type="password" name="mqtt_pass" placeholder="MQTT Pass">
+
+                <hr>
+                <h2>Mesh Settings</h2>
+                <input type="text" name="m_prefix" placeholder="Mesh Prefix">
+                <input type="password" name="m_pass" placeholder="Mesh Pass">
+                <input type="number" name="m_port" placeholder="Port (e.g. 5555)" style="width: 80%; padding: 12px; margin: 10px; border: 1px solid #ccc; border-radius: 4px;">
+                
+                <input type="submit" value="Save & Restart">
+            </form>
+        </div>
+    </div>
+</body>
+</html>

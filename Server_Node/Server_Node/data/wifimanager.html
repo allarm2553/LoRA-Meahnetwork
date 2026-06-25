@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mesh Config</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Arial; text-align: center; background: #f4f4f4; }
+        .card { background: white; padding: 20px; border-radius: 10px; display: inline-block; margin-top: 50px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        input { width: 90%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; }
+        input[type=submit] { background: #034078; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Mesh Configuration</h2>
+        <form action="/" method="POST">
+            <input type="text" name="m_prefix" placeholder="Mesh Prefix" required>
+            <input type="text" name="m_pass" placeholder="Mesh Password" required>
+            <input type="number" name="m_port" placeholder="Mesh Port (e.g. 5555)" required>
+            <input type="submit" value="Save & Restart">
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Mesh Relay Node Configuration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .output-col h5 {
+            margin: 8px 0 4px 0;
+            color: #94a3b8;
+            font-size: 0.8rem;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h3>Mesh Relay Node Settings</h3>
+        <form action="/" method="POST">
+            <div class="section-title">1. Node Settings</div>
+            <label for="m_name">Node Name (ชื่อโหนด):</label>
+            <input type="text" id="m_name" name="m_name" placeholder="Relay-01" required>
+
+            <div class="section-title">2. Mesh Settings</div>
+            <label for="m_prefix">Mesh Prefix (SSID):</label>
+            <input type="text" id="m_prefix" name="m_prefix" required>
+            
+            <label for="m_pass">Mesh Password:</label>
+            <input type="password" id="m_pass" name="m_pass" required>
+            
+            <label for="m_port">Mesh Port:</label>
+            <input type="number" id="m_port" name="m_port" value="5555" required>
+
+            <div class="section-title">3. Output Pins Config (GPIO, Mode & Switch)</div>
+            <div class="outputs-grid">
+                <!-- OUT 1 -->
+                <div class="output-col">
+                    <h4>OUT 1</h4>
+                    <h5>GPIO รีเลย์</h5>
+                    <select name="out1_pin">
+                        <option value="-1">ไม่ใช้งาน</option>
+                        <option value="2">GPIO 2</option>
+                        <option value="4">GPIO 4</option>
+                        <option value="5">GPIO 5</option>
+                        <option value="12">GPIO 12</option>
+                        <option value="13">GPIO 13</option>
+                        <option value="14">GPIO 14</option>
+                        <option value="15">GPIO 15</option>
+                        <option value="16">GPIO 16</option>
+                        <option value="17">GPIO 17</option>
+                        <option value="18">GPIO 18</option>
+                        <option value="19" selected>GPIO 19</option>
+                        <option value="21">GPIO 21</option>
+                        <option value="22">GPIO 22</option>
+                        <option value="23">GPIO 23</option>
+                        <option value="25">GPIO 25</option>
+                        <option value="26">GPIO 26</option>
+                        <option value="27">GPIO 27</option>
+                        <option value="32">GPIO 32</option>
+                        <option value="33">GPIO 33</option>
+                    </select>
+                    <select name="out1_active">
+                        <option value="1" selected>Active Low</option>
+                        <option value="0">Active High</option>
+                    </select>
+                    <h5>สวิตช์ควบคุม</h5>
+                    <select name="out1_sw">
+                        <option value="-1">ไม่ใช้งาน</option>
+                        <option value="2">GPIO 2</option>
+                        <option value="4">GPIO 4</option>
+                        <option value="5">GPIO 5</option>
+                        <option value="12">GPIO 12</option>
+                        <option value="13">GPIO 13</option>
+                        <option value="14">GPIO 14</option>
+                        <option value="15">GPIO 15</option>
+                        <option value="16">GPIO 16</option>
+                        <option value="17">GPIO 17</option>
+                        <option value="18">GPIO 18</option>
+                        <option value="19">GPIO 19</option>
+                        <option value="21">GPIO 21</option>
+                        <option value="22">GPIO 22</option>
+                        <option value="23">GPIO 23</option>
+                        <option value="25" selected>GPIO 25</option>
+                        <option value="26">GPIO 26</option>
+                        <option value="27">GPIO 27</option>
+                        <option value="32">GPIO 32</option>
+                        <option value="33">GPIO 33</option>
+                    </select>
+                </div>
+
+                <!-- OUT 2 -->
+                <div class="output-col">
+                    <h4>OUT 2</h4>
+                    <h5>GPIO รีเลย์</h5>
+                    <select name="out2_pin">
+                        <option value="-1">ไม่ใช้งาน</option>
+                        <option value="2">GPIO 2</option>
+                        <option value="4">GPIO 4</option>
+                        <option value="5" selected>GPIO 5</option>
+                        <option value="12">GPIO 12</option>
+                        <option value="13">GPIO 13</option>
+                        <option value="14">GPIO 14</option>
+                        <option value="15">GPIO 15</option>
+                        <option value="16">GPIO 16</option>
+                        <option value="17">GPIO 17</option>
+                        <option value="18">GPIO 18</option>
+                        <option value="19">GPIO 19</option>
+                        <option value="21">GPIO 21</option>
+                        <option value="22">GPIO 22</option>
+                        <option value="23">GPIO 23</option>
+                        <option value="25">GPIO 25</option>
+                        <option value="26">GPIO 26</option>
+                        <option value="27">GPIO 27</option>
+                        <option value="32">GPIO 32</option>
+                        <option value="33">GPIO 33</option>
+                    </select>
+                    <select name="out2_active">
+                        <option value="1" selected>Active Low</option>
+                        <option value="0">Active High</option>
+                    </select>
+                    <h5>สวิตช์ควบคุม</h5>
+                    <select name="out2_sw">
+                        <option value="-1">ไม่ใช้งาน</option>
+                        <option value="2">GPIO 2</option>
+                        <option value="4">GPIO 4</option>
+                        <option value="5">GPIO 5</option>
+                        <option value="12">GPIO 12</option>
+                        <option value="13">GPIO 13</option>
+                        <option value="14">GPIO 14</option>
+                        <option value="15">GPIO 15</option>
+                        <option value="16">GPIO 16</option>
+                        <option value="17">GPIO 17</option>
+                        <option value="18">GPIO 18</option>
+                        <option value="19">GPIO 19</option>
+                        <option value="21">GPIO 21</option>
+                        <option value="22">GPIO 22</option>
+                        <option value="23">GPIO 23</option>
+                        <option value="25">GPIO 25</option>
+                        <option value="26" selected>GPIO 26</option>
+                        <option value="27">GPIO 27</option>
+                        <option value="32">GPIO 32</option>
+                        <option value="33">GPIO 33</option>
+                    </select>
+                </div>
+
+                <!-- OUT 3 -->
+                <div class="output-col">
+                    <h4>OUT 3</h4>
+                    <h5>GPIO รีเลย์</h5>
+                    <select name="out3_pin">
+                        <option value="-1" selected>ไม่ใช้งาน</option>
+                        <option value="2">GPIO 2</option>
+                        <option value="4">GPIO 4</option>
+                        <option value="5">GPIO 5</option>
+                        <option value="12">GPIO 12</option>
+                        <option value="13">GPIO 13</option>
+                        <option value="14">GPIO 14</option>
+                        <option value="15">GPIO 15</option>
+                        <option value="16">GPIO 16</option>
+                        <option value="17">GPIO 17</option>
+                        <option value="18">GPIO 18</option>
+                        <option value="19">GPIO 19</option>
+                        <option value="21">GPIO 21</option>
+                        <option value="22">GPIO 22</option>
+                        <option value="23">GPIO 23</option>
+                        <option value="25">GPIO 25</option>
+                        <option value="26">GPIO 26</option>
+                        <option value="27">GPIO 27</option>
+                        <option value="32">GPIO 32</option>
+                        <option value="33">GPIO 33</option>
+                    </select>
+                    <select name="out3_active">
+                        <option value="1" selected>Active Low</option>
+                        <option value="0">Active High</option>
+                    </select>
+                    <h5>สวิตช์ควบคุม</h5>
+                    <select name="out3_sw">
+                        <option value="-1">ไม่ใช้งาน</option>
+                        <option value="2">GPIO 2</option>
+                        <option value="4">GPIO 4</option>
+                        <option value="5">GPIO 5</option>
+                        <option value="12">GPIO 12</option>
+                        <option value="13">GPIO 13</option>
+                        <option value="14">GPIO 14</option>
+                        <option value="15">GPIO 15</option>
+                        <option value="16">GPIO 16</option>
+                        <option value="17">GPIO 17</option>
+                        <option value="18">GPIO 18</option>
+                        <option value="19">GPIO 19</option>
+                        <option value="21">GPIO 21</option>
+                        <option value="22">GPIO 22</option>
+                        <option value="23">GPIO 23</option>
+                        <option value="25">GPIO 25</option>
+                        <option value="26">GPIO 26</option>
+                        <option value="27">GPIO 27</option>
+                        <option value="32" selected>GPIO 32</option>
+                        <option value="33">GPIO 33</option>
+                    </select>
+                </div>
+
+                <!-- OUT 4 -->
+                <div class="output-col">
+                    <h4>OUT 4</h4>
+                    <h5>GPIO รีเลย์</h5>
+                    <select name="out4_pin">
+                        <option value="-1" selected>ไม่ใช้งาน</option>
+                        <option value="2">GPIO 2</option>
+                        <option value="4">GPIO 4</option>
+                        <option value="5">GPIO 5</option>
+                        <option value="12">GPIO 12</option>
+                        <option value="13">GPIO 13</option>
+                        <option value="14">GPIO 14</option>
+                        <option value="15">GPIO 15</option>
+                        <option value="16">GPIO 16</option>
+                        <option value="17">GPIO 17</option>
+                        <option value="18">GPIO 18</option>
+                        <option value="19">GPIO 19</option>
+                        <option value="21">GPIO 21</option>
+                        <option value="22">GPIO 22</option>
+                        <option value="23">GPIO 23</option>
+                        <option value="25">GPIO 25</option>
+                        <option value="26">GPIO 26</option>
+                        <option value="27">GPIO 27</option>
+                        <option value="32">GPIO 32</option>
+                        <option value="33">GPIO 33</option>
+                    </select>
+                    <select name="out4_active">
+                        <option value="1" selected>Active Low</option>
+                        <option value="0">Active High</option>
+                    </select>
+                    <h5>สวิตช์ควบคุม</h5>
+                    <select name="out4_sw">
+                        <option value="-1">ไม่ใช้งาน</option>
+                        <option value="2">GPIO 2</option>
+                        <option value="4">GPIO 4</option>
+                        <option value="5">GPIO 5</option>
+                        <option value="12">GPIO 12</option>
+                        <option value="13">GPIO 13</option>
+                        <option value="14">GPIO 14</option>
+                        <option value="15">GPIO 15</option>
+                        <option value="16">GPIO 16</option>
+                        <option value="17">GPIO 17</option>
+                        <option value="18">GPIO 18</option>
+                        <option value="19">GPIO 19</option>
+                        <option value="21">GPIO 21</option>
+                        <option value="22">GPIO 22</option>
+                        <option value="23">GPIO 23</option>
+                        <option value="25">GPIO 25</option>
+                        <option value="26">GPIO 26</option>
+                        <option value="27">GPIO 27</option>
+                        <option value="32">GPIO 32</option>
+                        <option value="33" selected>GPIO 33</option>
+                    </select>
+                </div>
+
+
+            </div>
+
+            <button type="submit">บันทึกและรีสตาร์ท</button>
+        </form>
+    </div>
+</body>
+</html>

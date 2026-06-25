@@ -1,0 +1,15 @@
+# PlatformIO folders
+.pio/
+**/.pio/
+
+# VSCode folders
+.vscode/
+**/.vscode/
+
+# Build caches and outputs
+build/
+**/build/
+
+# OS generated files
+.DS_Store
+Thumbs.db

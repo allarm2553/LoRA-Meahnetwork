@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sensor Node Config</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background-color: #f4f4f4; padding: 20px; }
+        .card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); max-width: 350px; margin: auto; }
+        h2 { color: #034078; margin-bottom: 20px; }
+        label { display: block; text-align: left; font-size: 14px; color: #666; margin-bottom: 5px; }
+        input { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; font-size: 16px; }
+        input[type=submit] { background-color: #034078; color: white; border: none; cursor: pointer; transition: 0.3s; font-weight: bold; }
+        input[type=submit]:hover { background-color: #022c54; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Node Setup</h2>
+        <form action="/" method="POST">
+            <label>Node Name (e.g. Garden-01)</label>
+            <input type="text" name="m_name" placeholder="ตั้งชื่อให้อุปกรณ์" required>
+            
+            <label>Mesh Prefix (SSID)</label>
+            <input type="text" name="m_prefix" placeholder="ชื่อเครือข่าย Mesh" required>
+            
+            <label>Mesh Password</label>
+            <input type="text" name="m_pass" placeholder="รหัสผ่าน Mesh" required>
+            
+            <label>Port</label>
+            <input type="number" name="m_port" value="5555">
+            
+            <input type="submit" value="Save & Join Mesh">
+        </form>
+    </div>
+</body>
+</html>
